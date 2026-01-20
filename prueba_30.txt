@@ -1,0 +1,800 @@
+SP000001 trabajo playa viajar nuevo verde familia amigo triste pequeno lluvia correr casa comida gato agua montana musica baile feliz rojo escribir ciudad viejo escuela
+SP000002 verde viajar correr gato nuevo agua musica escuela familia baile pequeno grande leer feliz ciudad viejo playa escribir rapido trabajo casa amigo triste montana
+SP000003 playa viajar leer viejo perro casa comida grande triste correr familia escribir lento gato amigo baile pequeno escuela montana rojo feliz ciudad verde rapido
+SP000004 escuela familia ciudad grande viejo escribir perro triste lento casa musica rojo feliz montana pequeno correr playa nuevo amigo comida trabajo viajar leer sol
+SP000005 playa montana familia verde amigo baile musica agua rapido grande escuela nuevo feliz viajar pequeno casa lento triste viejo comida lluvia gato leer escribir
+SP000006 amigo verde ciudad perro comida sol viejo feliz musica playa correr grande escuela escribir triste lento rojo leer montana nuevo baile gato pequeno agua
+SP000007 verde trabajo escuela rojo grande lluvia montana leer amigo gato agua pequeno musica sol nuevo viajar viejo correr lento comida rapido casa playa feliz
+SP000008 comida gato familia grande triste feliz leer musica viejo escuela agua pequeno amigo nuevo trabajo baile lluvia montana rapido ciudad lento viajar rojo playa
+SP000009 grande playa nuevo agua triste casa rojo viajar correr sol familia viejo baile verde escuela musica amigo perro ciudad lluvia pequeno gato rapido lento
+SP000010 escuela nuevo musica leer perro rojo escribir triste viajar pequeno amigo lluvia rapido familia agua comida ciudad lento feliz sol correr verde baile grande
+SP000011 grande triste lluvia montana feliz trabajo escribir playa comida ciudad rojo familia rapido verde musica lento gato casa leer perro escuela amigo nuevo viejo
+SP000012 playa leer trabajo casa lluvia pequeno viejo verde triste escribir gato viajar correr sol lento nuevo amigo baile perro comida rojo familia montana rapido
+SP000013 musica agua gato lluvia nuevo verde viejo montana sol amigo escuela casa grande correr rapido leer ciudad comida lento feliz familia perro viajar escribir
+SP000014 nuevo pequeno baile perro grande familia leer escribir correr lluvia lento playa rapido viajar gato trabajo montana rojo musica amigo sol agua comida escuela
+SP000015 familia lento trabajo escribir ciudad triste comida rapido viajar escuela casa gato sol playa leer lluvia agua musica perro rojo pequeno amigo feliz grande
+SP000016 rojo leer musica rapido ciudad verde viejo gato triste amigo nuevo escuela agua perro montana feliz grande lluvia comida trabajo baile playa familia sol
+SP000017 escribir lento verde nuevo comida musica triste familia leer playa sol ciudad trabajo rapido viejo perro viajar grande rojo montana feliz casa correr lluvia
+SP000018 leer baile nuevo musica sol escribir feliz verde familia trabajo lento viajar rojo correr lluvia grande viejo playa pequeno triste comida agua ciudad casa
+SP000019 lluvia perro escuela musica verde rapido escribir leer triste lento agua trabajo familia sol playa nuevo rojo viajar montana ciudad gato baile correr comida
+SP000020 musica trabajo familia feliz casa playa agua baile viejo lento sol nuevo escribir pequeno comida ciudad gato perro correr viajar rapido montana verde leer
+SP000021 comida rojo verde pequeno playa trabajo baile ciudad lento amigo agua leer casa lluvia feliz familia sol perro escribir correr triste escuela grande rapido
+SP000022 viajar leer escribir pequeno grande triste musica viejo lluvia familia gato lento sol perro playa baile feliz correr agua casa ciudad nuevo verde trabajo
+SP000023 lento escribir casa gato leer nuevo triste playa verde rojo agua ciudad perro pequeno amigo rapido musica escuela trabajo montana comida feliz correr sol
+SP000024 lento grande comida ciudad trabajo leer verde perro montana amigo triste pequeno nuevo playa musica rojo gato lluvia casa sol rapido baile escribir familia
+SP000025 escribir montana triste gato escuela playa viejo agua casa pequeno ciudad viajar sol rojo familia lento baile correr trabajo musica nuevo leer verde amigo
+SP000026 amigo montana comida feliz escuela familia gato perro lento correr verde casa grande triste musica nuevo rojo playa trabajo sol agua baile viejo pequeno
+SP000027 musica gato ciudad trabajo lento verde feliz montana viejo escuela triste rapido leer lluvia casa escribir sol rojo perro nuevo pequeno viajar comida baile
+SP000028 correr playa lento comida familia ciudad sol leer amigo escribir rapido baile feliz viajar triste nuevo grande trabajo montana viejo gato verde pequeno lluvia
+SP000029 playa comida familia amigo grande perro lluvia escribir sol lento triste viejo musica gato feliz verde rapido escuela rojo viajar casa trabajo correr nuevo
+SP000030 agua pequeno rapido grande viejo baile lento feliz leer correr sol triste comida perro ciudad escribir lluvia trabajo rojo nuevo musica montana gato verde
+SP000031 ciudad nuevo sol familia agua playa montana viajar musica rapido pequeno comida viejo correr leer baile casa amigo verde lento escuela rojo lluvia grande
+SP000032 baile nuevo viejo trabajo montana lluvia rojo amigo verde ciudad rapido comida musica viajar sol agua playa grande casa familia triste gato pequeno correr
+SP000033 viajar sol casa correr agua feliz escribir perro rojo musica pequeno amigo montana leer trabajo familia rapido playa lento baile nuevo lluvia comida ciudad
+SP000034 playa leer montana agua lento baile perro viajar sol grande rojo escuela triste nuevo gato ciudad escribir pequeno feliz familia amigo correr lluvia rapido
+SP000035 lluvia rojo ciudad grande baile sol perro familia feliz comida leer viejo gato verde playa montana pequeno rapido lento musica agua viajar correr trabajo
+SP000036 montana rapido verde escribir triste viajar nuevo lluvia pequeno correr amigo sol trabajo rojo comida escuela baile playa grande leer feliz viejo lento ciudad
+SP000037 agua viajar verde ciudad correr casa trabajo escuela rojo pequeno leer gato triste perro playa escribir feliz comida amigo baile lento grande nuevo viejo
+SP000038 playa montana lluvia viajar amigo rojo verde familia lento musica baile viejo escribir comida triste rapido feliz casa nuevo sol correr grande gato ciudad
+SP000039 trabajo leer casa gato musica comida pequeno verde amigo perro nuevo feliz viejo viajar baile sol grande escribir agua rojo familia ciudad escuela correr
+SP000040 comida escuela correr viejo rapido musica lento baile leer trabajo agua ciudad casa pequeno lluvia grande triste gato feliz sol nuevo viajar amigo familia
+SP000041 comida sol playa montana grande verde leer escuela musica escribir pequeno casa correr rojo viajar rapido nuevo triste viejo trabajo baile lluvia amigo perro
+SP000042 trabajo comida gato ciudad sol triste playa baile pequeno rojo perro rapido montana casa feliz lento amigo lluvia musica leer viejo verde grande escribir
+SP000043 lento gato viajar nuevo amigo verde lluvia familia escuela sol perro comida feliz escribir musica casa pequeno montana agua trabajo triste baile rapido viejo
+SP000044 triste amigo escribir viajar correr rapido rojo nuevo lento verde gato playa familia ciudad musica pequeno lluvia sol baile agua montana leer casa escuela
+SP000045 baile rojo montana lento feliz sol viajar gato leer familia verde escuela playa ciudad correr comida pequeno agua grande triste rapido musica viejo lluvia
+SP000046 feliz musica ciudad rojo lluvia sol playa escuela lento escribir nuevo rapido familia perro pequeno comida viajar agua trabajo correr viejo triste casa amigo
+SP000047 trabajo grande escribir lluvia amigo rapido feliz lento casa musica playa agua triste correr viajar baile rojo ciudad viejo verde leer nuevo gato pequeno
+SP000048 correr escuela triste gato verde feliz escribir montana baile playa lluvia familia leer rojo comida sol ciudad viejo lento amigo nuevo agua trabajo casa
+SP000049 amigo nuevo grande trabajo casa perro viejo triste comida montana sol leer viajar correr lluvia musica agua escribir lento ciudad escuela verde baile rojo
+SP000050 leer gato sol rapido trabajo grande pequeno viejo triste baile nuevo verde agua lento familia musica correr perro casa playa lluvia viajar ciudad comida
+SP000051 viajar verde playa casa nuevo montana sol correr ciudad gato baile musica rojo leer escribir trabajo familia comida agua lento pequeno viejo rapido perro
+SP000052 verde lento casa playa montana pequeno comida viejo trabajo sol rojo ciudad baile leer correr escribir escuela viajar amigo musica gato triste nuevo feliz
+SP000053 grande perro lento triste playa casa sol lluvia escribir comida leer familia viajar gato trabajo escuela correr amigo nuevo musica rojo ciudad baile rapido
+SP000054 baile trabajo viejo lluvia triste familia comida perro grande feliz leer rapido casa verde playa correr lento rojo escribir montana pequeno viajar gato amigo
+SP000055 verde rapido agua viejo lluvia rojo perro montana escribir feliz playa amigo baile leer trabajo comida grande familia pequeno viajar gato triste casa ciudad
+SP000056 verde viajar playa escribir lento viejo familia escuela grande pequeno leer nuevo gato ciudad musica rojo amigo agua correr perro sol lluvia feliz casa
+SP000057 lluvia musica familia escribir triste sol casa nuevo rapido lento gato viejo comida playa correr amigo rojo trabajo verde viajar grande montana feliz escuela
+SP000058 lento familia playa rapido feliz perro pequeno correr nuevo lluvia ciudad musica trabajo viejo verde montana casa leer gato amigo agua viajar escribir comida
+SP000059 musica trabajo viajar viejo perro pequeno lluvia triste lento amigo leer rojo sol playa gato baile escribir verde agua montana escuela nuevo grande familia
+SP000060 musica lluvia playa viejo casa viajar feliz gato lento familia rapido leer montana verde sol amigo perro pequeno comida triste nuevo rojo trabajo correr
+SP000061 trabajo musica sol escuela rojo lento comida viajar pequeno escribir viejo familia baile perro gato agua triste correr montana grande rapido lluvia amigo playa
+SP000062 baile playa perro sol grande rojo escuela musica agua nuevo trabajo casa gato ciudad montana pequeno viajar correr triste amigo lento familia rapido viejo
+SP000063 casa montana comida verde rapido nuevo gato lluvia perro amigo viejo familia sol lento pequeno grande triste ciudad escribir baile escuela playa correr feliz
+SP000064 ciudad agua trabajo viajar rojo grande triste escuela gato lluvia rapido baile nuevo lento amigo playa casa correr leer verde montana escribir musica sol
+SP000065 musica familia rojo casa grande nuevo escuela leer montana viajar agua trabajo correr pequeno rapido triste ciudad lluvia feliz playa verde perro lento escribir
+SP000066 viajar grande lluvia viejo escribir amigo pequeno musica correr leer rapido agua lento gato montana sol ciudad feliz trabajo nuevo verde comida casa triste
+SP000067 playa triste pequeno musica baile correr feliz rapido escribir escuela viejo grande sol lento leer amigo agua casa verde comida trabajo rojo ciudad familia
+SP000068 musica playa triste agua pequeno escribir casa rojo viejo perro leer trabajo feliz grande viajar amigo gato escuela comida ciudad correr nuevo sol baile
+SP000069 grande escribir nuevo gato leer playa triste baile trabajo escuela familia pequeno sol casa viejo feliz perro viajar rapido montana lluvia lento ciudad correr
+SP000070 escuela viajar leer musica grande familia pequeno lento playa trabajo nuevo comida gato amigo perro lluvia agua verde feliz escribir baile rojo sol ciudad
+SP000071 nuevo agua escuela trabajo comida correr rojo ciudad triste leer casa escribir gato rapido lento perro viajar amigo montana grande feliz lluvia baile musica
+SP000072 sol playa casa verde correr lento amigo perro ciudad viejo agua lluvia rojo nuevo musica rapido gato pequeno viajar montana comida escuela feliz grande
+SP000073 ciudad escribir pequeno triste rapido playa agua escuela viejo gato viajar leer verde sol musica lento casa grande trabajo baile correr perro rojo feliz
+SP000074 viajar feliz sol familia musica grande comida trabajo playa montana pequeno nuevo casa verde rojo rapido gato lento agua amigo leer escuela ciudad viejo
+SP000075 triste gato viejo casa musica montana escribir playa lluvia correr comida baile nuevo perro leer escuela rapido rojo grande feliz trabajo ciudad agua verde
+SP000076 montana casa verde amigo perro familia escribir viajar grande comida gato feliz nuevo leer viejo lluvia ciudad sol playa agua lento rapido correr baile
+SP000077 perro feliz montana leer gato agua ciudad pequeno sol verde viajar familia comida casa amigo rojo correr lluvia escribir triste baile trabajo playa lento
+SP000078 comida rapido pequeno playa viajar gato perro amigo nuevo escuela familia feliz ciudad lento casa triste sol trabajo leer verde musica baile rojo escribir
+SP000079 feliz grande viejo triste playa correr escuela gato sol ciudad casa perro rapido musica lluvia nuevo rojo amigo verde familia agua trabajo escribir comida
+SP000080 leer verde pequeno rojo grande agua trabajo playa lento comida viejo casa ciudad perro rapido triste baile escribir nuevo correr musica sol amigo lluvia
+SP000081 ciudad lluvia nuevo rojo familia pequeno triste gato leer comida rapido casa viajar correr baile grande lento trabajo amigo montana agua escribir viejo perro
+SP000082 leer correr nuevo perro agua rojo verde familia pequeno ciudad trabajo escuela montana viajar musica gato lluvia rapido casa escribir baile lento amigo comida
+SP000083 triste amigo casa escribir viejo rojo agua verde sol viajar baile gato comida ciudad perro playa trabajo musica nuevo montana escuela pequeno familia leer
+SP000084 amigo trabajo pequeno lento correr casa rapido montana leer escribir rojo triste perro feliz familia comida escuela lluvia musica ciudad baile verde viejo agua
+SP000085 gato verde rojo familia viejo correr perro triste montana pequeno sol grande amigo baile trabajo viajar rapido escuela agua casa feliz escribir lento musica
+SP000086 lluvia familia baile escuela grande sol viajar amigo montana playa nuevo rapido perro pequeno ciudad verde casa rojo musica agua escribir gato lento comida
+SP000087 feliz agua amigo leer lento casa rapido trabajo viajar gato baile pequeno grande verde escribir nuevo comida viejo ciudad correr familia sol lluvia perro
+SP000088 grande playa trabajo verde correr rapido escuela perro familia baile triste ciudad montana feliz rojo lento sol pequeno musica casa comida leer lluvia escribir
+SP000089 rojo sol trabajo lluvia verde familia nuevo lento baile playa ciudad correr feliz pequeno gato comida agua triste grande rapido viajar casa montana perro
+SP000090 agua montana lento viajar correr nuevo playa verde familia leer baile trabajo casa comida perro pequeno escuela triste amigo rapido escribir lluvia sol viejo
+SP000091 musica escuela pequeno amigo comida casa lento triste lluvia viejo verde familia playa gato sol leer nuevo viajar rojo grande escribir montana feliz baile
+SP000092 baile perro rapido comida feliz grande gato trabajo correr sol ciudad familia musica viejo rojo verde lluvia amigo viajar escribir playa montana lento nuevo
+SP000093 feliz escribir viajar montana amigo rapido casa lento verde comida familia musica nuevo ciudad agua leer trabajo rojo playa sol escuela viejo perro pequeno
+SP000094 leer verde playa musica grande escuela baile amigo lluvia ciudad sol familia casa perro rojo viajar viejo nuevo rapido montana lento gato escribir pequeno
+SP000095 perro leer nuevo amigo playa rojo musica correr agua rapido lento casa trabajo gato comida grande triste escuela baile feliz viejo ciudad montana familia
+SP000096 nuevo agua leer trabajo musica pequeno playa escuela perro verde escribir baile viejo feliz viajar gato amigo lento ciudad correr grande comida rapido casa
+SP000097 viejo comida grande lluvia montana baile musica amigo ciudad perro viajar trabajo gato casa correr playa lento nuevo verde agua feliz triste rapido familia
+SP000098 familia agua gato montana grande amigo perro feliz verde pequeno nuevo triste lento playa baile musica correr rojo escuela sol comida viajar leer casa
+SP000099 verde feliz familia comida amigo sol musica grande playa lento escribir trabajo lluvia casa rojo viajar gato baile correr escuela perro viejo ciudad rapido
+SP000100 lento viejo sol pequeno grande escribir ciudad musica gato nuevo leer feliz trabajo baile lluvia escuela correr verde agua viajar familia montana casa rojo
+SP000101 leer familia montana feliz pequeno escuela trabajo correr comida verde escribir nuevo grande agua rapido playa perro casa ciudad amigo musica gato viajar viejo
+SP000102 pequeno viejo perro familia gato baile leer escuela correr lento escribir trabajo viajar grande triste casa playa amigo verde musica nuevo rapido rojo feliz
+SP000103 gato escribir leer rojo viajar comida lluvia lento grande escuela montana triste rapido sol agua casa pequeno trabajo musica amigo nuevo correr ciudad viejo
+SP000104 escuela comida lluvia grande casa pequeno playa viajar rapido triste familia viejo gato montana lento baile feliz verde amigo ciudad musica nuevo correr perro
+SP000105 gato baile familia musica feliz amigo playa nuevo triste perro grande rojo lento viejo casa lluvia leer sol trabajo rapido verde montana viajar agua
+SP000106 escuela lluvia verde nuevo montana casa rojo baile lento triste agua gato grande viajar sol correr familia musica escribir pequeno amigo feliz comida rapido
+SP000107 rojo verde perro escribir agua lento baile lluvia leer musica triste playa viejo rapido sol familia gato pequeno casa comida correr viajar amigo grande
+SP000108 perro rojo musica correr montana escuela rapido lento trabajo sol triste playa baile grande amigo feliz lluvia ciudad nuevo comida viejo viajar familia escribir
+SP000109 triste leer baile feliz rapido grande pequeno montana lento gato escuela rojo viajar sol escribir playa agua ciudad viejo amigo musica perro correr comida
+SP000110 triste trabajo viajar lento comida musica ciudad grande gato feliz viejo perro nuevo familia lluvia sol playa pequeno escribir leer escuela verde rapido correr
+SP000111 casa grande pequeno playa nuevo perro amigo musica ciudad rojo gato viejo comida correr lento agua verde feliz trabajo escuela triste montana viajar familia
+SP000112 ciudad sol casa rapido baile triste escribir lluvia nuevo gato escuela verde perro comida lento trabajo feliz familia viejo montana rojo pequeno playa grande
+SP000113 gato rapido lluvia feliz lento montana baile playa casa viejo agua rojo verde escribir trabajo sol correr pequeno nuevo musica grande perro escuela triste
+SP000114 rapido gato comida musica lento viejo baile amigo agua correr lluvia perro familia leer rojo viajar escribir sol playa ciudad casa montana escuela nuevo
+SP000115 feliz gato rapido viejo lluvia nuevo leer pequeno trabajo triste amigo perro playa lento sol familia escribir ciudad viajar correr agua comida montana escuela
+SP000116 comida feliz viajar rojo familia baile sol pequeno casa nuevo lento grande amigo rapido agua viejo correr escuela gato ciudad lluvia montana triste perro
+SP000117 rojo lento trabajo amigo correr familia verde comida escuela rapido baile feliz sol nuevo casa montana viajar agua gato lluvia playa musica triste grande
+SP000118 triste amigo lento pequeno comida viejo casa escribir verde rojo gato escuela sol ciudad leer playa correr grande rapido musica nuevo familia viajar agua
+SP000119 montana comida baile familia playa pequeno escribir leer sol perro lento trabajo casa rojo viajar agua escuela triste musica correr feliz lluvia viejo verde
+SP000120 montana agua grande lluvia musica playa leer verde lento nuevo pequeno viejo rapido ciudad casa familia triste sol comida perro escuela gato correr trabajo
+SP000121 viajar leer verde trabajo baile correr comida perro lluvia musica montana casa amigo rojo escribir lento triste gato rapido pequeno agua grande feliz sol
+SP000122 verde musica lento escribir viejo playa pequeno montana sol comida casa ciudad nuevo baile correr perro trabajo gato familia rapido feliz grande viajar triste
+SP000123 viajar lento pequeno correr viejo triste leer rapido trabajo agua perro escribir escuela baile sol rojo gato nuevo casa familia montana lluvia playa grande
+SP000124 correr grande agua pequeno verde feliz lluvia ciudad rapido viajar escribir gato musica casa playa lento baile amigo trabajo leer familia escuela comida rojo
+SP000125 lluvia familia rojo correr sol agua perro montana escribir escuela pequeno comida rapido amigo leer verde feliz triste viejo lento casa viajar gato baile
+SP000126 viejo sol trabajo ciudad rojo triste viajar lento gato comida perro playa verde casa escuela leer pequeno correr rapido agua nuevo musica feliz grande
+SP000127 casa leer gato comida pequeno amigo ciudad musica sol verde lluvia triste montana familia rapido feliz perro trabajo escribir viejo viajar agua escuela grande
+SP000128 escribir viejo grande montana leer escuela feliz perro trabajo agua amigo comida triste ciudad correr pequeno lluvia rojo gato casa musica sol viajar nuevo
+SP000129 gato viejo verde lento montana triste musica perro comida trabajo agua grande ciudad nuevo correr rapido casa amigo baile escribir rojo pequeno familia playa
+SP000130 nuevo triste rapido ciudad gato agua feliz casa familia viajar grande rojo escribir comida lluvia viejo sol playa lento escuela correr leer amigo pequeno
+SP000131 feliz escribir familia rojo triste nuevo agua lento rapido verde grande playa baile comida correr escuela amigo sol musica leer gato trabajo pequeno perro
+SP000132 triste montana leer escribir trabajo sol perro pequeno lluvia comida amigo correr familia feliz grande viejo ciudad escuela rojo musica gato lento casa playa
+SP000133 perro verde trabajo nuevo pequeno lluvia lento viajar playa rapido musica montana grande feliz comida casa baile escuela ciudad familia agua sol leer amigo
+SP000134 sol feliz trabajo rapido leer comida perro viajar correr verde lluvia playa viejo pequeno lento casa baile agua gato amigo musica rojo nuevo escribir
+SP000135 lluvia lento montana sol perro amigo pequeno escuela ciudad casa leer agua gato trabajo rapido verde baile rojo triste escribir comida correr familia viejo
+SP000136 baile leer lluvia musica sol casa montana comida viejo familia escribir verde triste feliz escuela rapido trabajo lento agua perro ciudad correr playa pequeno
+SP000137 viejo viajar rapido lento escribir musica correr rojo escuela leer lluvia trabajo sol triste perro comida pequeno montana ciudad verde gato amigo baile playa
+SP000138 amigo familia rojo correr leer ciudad escuela viajar viejo musica casa comida verde playa trabajo nuevo montana sol feliz lluvia perro lento rapido triste
+SP000139 triste rapido playa musica leer trabajo familia gato grande amigo lento baile comida perro montana nuevo lluvia verde escuela viejo correr ciudad rojo agua
+SP000140 escuela montana pequeno sol triste playa lluvia familia viejo casa lento grande trabajo agua leer rojo feliz correr rapido amigo escribir ciudad verde gato
+SP000141 sol agua viejo pequeno feliz lluvia viajar montana ciudad familia comida trabajo verde baile casa playa gato leer escribir musica lento nuevo rojo escuela
+SP000142 amigo agua comida sol triste gato verde playa trabajo nuevo perro casa baile viejo viajar grande familia leer feliz lento escuela escribir rapido musica
+SP000143 trabajo escribir comida rojo montana verde agua musica viajar familia perro sol viejo feliz pequeno casa nuevo grande correr leer gato amigo baile playa
+SP000144 triste playa nuevo amigo comida sol escuela grande rapido rojo ciudad correr montana trabajo familia viajar gato verde casa lluvia leer musica viejo lento
+SP000145 pequeno playa baile casa gato perro correr escuela triste montana musica trabajo rojo escribir feliz amigo lento viajar familia leer lluvia comida grande viejo
+SP000146 ciudad rojo lento grande viejo pequeno trabajo nuevo playa verde triste escuela amigo rapido leer montana gato lluvia perro correr viajar familia musica casa
+SP000147 rojo verde gato comida escribir baile rapido escuela amigo familia musica casa pequeno perro sol lluvia triste lento nuevo viejo viajar trabajo playa feliz
+SP000148 lluvia familia lento rapido escribir leer musica ciudad grande pequeno sol verde nuevo agua perro viejo triste gato rojo correr amigo baile escuela montana
+SP000149 baile gato triste montana viajar leer comida musica verde viejo ciudad rapido nuevo pequeno escribir familia sol feliz correr perro grande casa trabajo playa
+SP000150 sol ciudad escribir montana triste leer correr rapido familia feliz comida musica baile casa viajar lluvia rojo escuela grande playa agua nuevo gato pequeno
+SP000151 pequeno nuevo escuela playa escribir agua rapido grande familia triste amigo lento viajar casa feliz musica comida baile rojo leer trabajo gato sol viejo
+SP000152 familia nuevo comida agua viejo perro sol ciudad montana verde lento lluvia casa correr amigo viajar leer feliz gato grande baile trabajo triste musica
+SP000153 ciudad viejo rapido montana feliz viajar comida escribir perro lluvia agua musica grande correr baile triste leer playa familia pequeno escuela verde lento sol
+SP000154 nuevo playa amigo ciudad viejo lento agua pequeno perro feliz familia casa sol baile lluvia grande musica rojo leer gato escribir triste correr montana
+SP000155 comida lluvia familia sol leer feliz baile casa nuevo escuela gato amigo ciudad agua rapido verde triste escribir montana grande correr trabajo playa pequeno
+SP000156 feliz sol escuela amigo gato perro lento correr musica triste verde nuevo pequeno casa agua playa leer familia ciudad rojo viajar escribir baile lluvia
+SP000157 feliz escribir triste leer perro trabajo rojo gato playa amigo casa montana escuela pequeno nuevo lluvia sol lento correr viejo baile ciudad grande comida
+SP000158 triste montana rapido escuela lluvia comida lento casa correr pequeno nuevo trabajo musica baile ciudad feliz verde perro viejo sol playa amigo grande gato
+SP000159 nuevo escuela baile comida correr agua viejo sol triste escribir casa montana viajar lluvia pequeno verde rojo playa gato leer familia trabajo ciudad perro
+SP000160 ciudad comida lluvia escribir viejo baile sol lento viajar correr playa feliz agua perro grande montana rapido pequeno amigo trabajo verde rojo casa escuela
+SP000161 lluvia leer feliz sol gato correr pequeno playa triste montana familia casa rojo amigo perro verde agua baile viajar escribir trabajo lento ciudad rapido
+SP000162 musica familia grande trabajo verde comida ciudad triste playa viajar feliz perro montana lluvia agua escribir sol viejo rapido gato amigo escuela leer nuevo
+SP000163 lento musica nuevo amigo correr casa comida escuela agua sol pequeno ciudad gato familia lluvia escribir playa feliz montana trabajo verde viejo viajar rojo
+SP000164 correr escribir viejo comida triste ciudad montana grande rapido baile lento trabajo verde viajar rojo casa gato familia agua nuevo playa leer feliz escuela
+SP000165 escuela pequeno sol montana agua casa rapido lento musica amigo leer grande lluvia triste rojo baile playa viajar correr gato nuevo viejo trabajo verde
+SP000166 correr lento viajar amigo leer triste comida familia gato nuevo rapido trabajo pequeno feliz grande verde escribir musica viejo lluvia casa escuela baile rojo
+SP000167 rapido lluvia gato musica sol rojo correr perro grande amigo pequeno feliz playa montana familia baile comida viejo escribir trabajo leer nuevo casa escuela
+SP000168 grande rapido pequeno leer comida feliz baile ciudad nuevo lento triste rojo perro amigo escuela trabajo musica viejo gato familia escribir viajar sol agua
+SP000169 viajar casa gato montana escribir nuevo sol amigo perro comida rapido playa leer lento rojo ciudad verde lluvia feliz agua correr baile escuela pequeno
+SP000170 montana trabajo baile familia lluvia agua viejo triste correr escuela comida musica verde pequeno ciudad rojo nuevo escribir leer lento viajar amigo sol rapido
+SP000171 comida lento gato perro feliz musica baile ciudad nuevo grande leer lluvia escribir pequeno trabajo rapido sol casa viajar viejo familia triste montana correr
+SP000172 casa escribir grande playa baile comida correr perro trabajo feliz montana escuela viajar triste sol viejo lluvia musica familia leer rojo verde rapido nuevo
+SP000173 casa sol rapido lluvia agua verde grande perro ciudad playa lento feliz escribir gato montana correr rojo musica escuela triste trabajo leer pequeno nuevo
+SP000174 trabajo musica lento viajar perro escribir grande verde gato familia leer triste playa casa escuela viejo agua sol baile ciudad pequeno correr comida montana
+SP000175 escribir montana agua sol perro rojo ciudad viejo comida familia verde leer trabajo lento musica triste lluvia grande rapido viajar feliz escuela casa pequeno
+SP000176 agua trabajo comida rapido baile escribir feliz musica correr grande sol ciudad escuela gato familia perro rojo lluvia amigo casa verde triste viejo lento
+SP000177 rojo rapido feliz verde baile trabajo ciudad nuevo escuela sol amigo leer grande comida gato pequeno viejo playa montana triste lluvia familia correr musica
+SP000178 baile viajar casa nuevo comida escuela rojo verde escribir agua musica gato sol correr perro montana amigo trabajo leer lluvia feliz grande triste playa
+SP000179 escribir triste grande escuela agua verde trabajo rojo playa musica lento montana familia leer correr nuevo casa ciudad lluvia pequeno viejo baile feliz viajar
+SP000180 lento pequeno familia perro montana escribir escuela agua baile grande ciudad verde leer rojo trabajo viajar triste comida correr amigo sol musica playa casa
+SP000181 rojo sol trabajo nuevo escuela amigo ciudad correr agua playa grande casa comida perro rapido leer musica gato montana lento viejo familia feliz viajar
+SP000182 verde viejo playa ciudad gato montana triste feliz casa rapido rojo lento lluvia viajar baile escuela leer pequeno musica escribir trabajo correr comida sol
+SP000183 rojo lluvia trabajo escribir musica rapido amigo verde pequeno ciudad playa feliz sol nuevo leer viejo gato correr montana baile grande comida familia lento
+SP000184 pequeno agua lluvia grande trabajo musica montana baile ciudad casa viejo amigo verde comida sol escuela leer triste rapido correr familia viajar escribir lento
+SP000185 escuela perro viejo trabajo nuevo viajar playa rapido lluvia correr ciudad casa gato comida triste agua familia sol amigo baile feliz leer grande escribir
+SP000186 nuevo agua familia leer rapido casa perro rojo grande pequeno ciudad viajar feliz trabajo lluvia viejo triste montana sol comida escuela amigo musica baile
+SP000187 casa grande escuela escribir lluvia nuevo comida viajar lento playa verde familia gato musica agua pequeno ciudad viejo perro leer amigo triste baile feliz
+SP000188 musica rojo baile viajar montana casa nuevo feliz lento grande triste ciudad pequeno leer trabajo playa perro viejo verde escuela familia sol rapido lluvia
+SP000189 sol rojo escribir playa baile lluvia pequeno feliz trabajo ciudad escuela musica verde familia triste gato casa rapido grande viejo correr lento montana nuevo
+SP000190 amigo playa rapido musica familia grande correr baile triste agua casa escuela comida verde perro sol rojo viajar trabajo pequeno ciudad leer lento escribir
+SP000191 viejo triste verde trabajo agua comida amigo nuevo rapido montana casa feliz grande familia escribir viajar lluvia pequeno correr rojo gato musica sol perro
+SP000192 sol playa feliz familia triste grande comida leer correr escribir amigo perro verde musica rapido escuela baile montana agua lento viajar casa viejo gato
+SP000193 escuela perro musica familia agua verde viajar correr lento rapido sol playa triste rojo comida gato trabajo leer ciudad nuevo feliz grande casa escribir
+SP000194 musica amigo pequeno playa lento leer correr verde escribir rapido nuevo triste ciudad montana familia agua escuela rojo gato sol lluvia perro trabajo baile
+SP000195 agua viejo playa rapido casa montana rojo amigo escribir baile perro leer nuevo viajar comida lento feliz lluvia pequeno sol musica grande familia triste
+SP000196 verde montana playa ciudad agua lluvia pequeno sol comida escribir musica leer escuela baile rapido perro trabajo triste lento viajar grande gato correr familia
+SP000197 escuela leer viejo ciudad gato nuevo triste lento viajar familia rapido baile correr grande casa playa verde trabajo amigo comida feliz musica lluvia pequeno
+SP000198 triste sol montana grande feliz lento trabajo lluvia ciudad escuela escribir rojo agua viejo pequeno nuevo rapido viajar amigo comida leer verde gato baile
+SP000199 comida lento amigo verde casa ciudad musica escribir playa trabajo familia sol pequeno feliz baile nuevo grande leer rojo viejo viajar correr rapido lluvia
+SP000200 triste nuevo sol verde casa montana lento escuela leer viejo amigo viajar perro ciudad playa grande musica lluvia escribir baile rapido familia pequeno comida
+EN000001 slow old new green school happy fast music travel cat beach small rain work
+EN000002 small sad big run green mountain travel house happy work friend music school new
+EN000003 city sad dog new music slow work happy house dance big travel small cat
+EN000004 music run beach small cat sun work food school big write rain old green
+EN000005 family music sun write city school happy mountain dance read green big new work
+EN000006 write fast food mountain run slow school new cat sun work dance old big
+EN000007 work music city water mountain house green dog read rain family write cat new
+EN000008 read mountain dog new city happy friend write big music small beach water family
+EN000009 red house beach friend read new family small food green run happy fast city
+EN000010 small school music dog food run sad beach write city water happy new rain
+EN000011 house read slow mountain friend write water beach work big red dog travel run
+EN000012 new mountain music family dance write green water rain sun red travel beach work
+EN000013 green house read beach red big sad mountain work slow food family music sun
+EN000014 water write read beach travel rain mountain old friend family school music city sun
+EN000015 red dance city water small read sad food sun music work write dog big
+EN000016 old small travel red friend work rain food sad city beach happy music house
+EN000017 beach run house water dog write cat sad fast big sun city old friend
+EN000018 house happy city dance family new sun green food water beach school read music
+EN000019 friend rain old sad dance city sun dog food big mountain house small run
+EN000020 slow new water big dance travel city house dog write rain happy fast red
+EN000021 water city sun mountain dog rain family work write food run sad old music
+EN000022 family old beach big read friend new sun green cat music red water rain
+EN000023 sun beach rain sad school run big house green new read city food fast
+EN000024 friend read rain beach dog school sun food write house happy red run dance
+EN000025 water small dog write friend run green big red city house old cat family
+EN000026 old sun water travel small food mountain dog house work friend rain run big
+EN000027 travel dance rain happy family write water friend big dog school house cat run
+EN000028 music fast small green dog travel read friend family house write slow happy new
+EN000029 water family dance food city run music read old house happy fast friend school
+EN000030 write small friend rain sun slow red dance new run water house music sad
+EN000031 big happy food work write mountain fast travel rain water run green red new
+EN000032 beach rain mountain big write travel sad family sun green water school friend city
+EN000033 run beach green city slow write big travel music new house red friend food
+EN000034 water friend beach cat family school dance sad green red city music happy fast
+EN000035 cat music dog green fast water old food friend red travel slow city new
+EN000036 green food big travel run dance old friend fast water dog slow write happy
+EN000037 city cat write travel school green happy sun beach music run house new slow
+EN000038 fast beach read old school friend mountain new slow work small water rain travel
+EN000039 dog friend slow small city happy green travel music school house sad rain family
+EN000040 fast school work food travel dog old write new happy music run sad red
+EN000041 water dog cat dance mountain rain travel happy green write new city beach old
+EN000042 friend write rain happy house music slow dance school red big fast sun food
+EN000043 water happy dog music sun red beach write read friend old rain city family
+EN000044 green dog fast music run small read happy mountain food new friend slow school
+EN000045 read music family travel fast sun dog rain beach red school cat food water
+EN000046 fast water red small new travel family cat rain big read green beach food
+EN000047 green school slow rain red work fast new sad dance house water beach sun
+EN000048 work dance travel old school read big dog sun write small run family rain
+EN000049 work city dog cat green run mountain travel house music red slow sad sun
+EN000050 school slow rain red big music work cat fast water new small beach read
+EN000051 sun green house big city read mountain happy school small friend old dance beach
+EN000052 green food city big new write school cat mountain beach read house sad music
+EN000053 old small food travel big cat work friend family house slow happy sun run
+EN000054 house travel sun dance mountain fast new water run cat music old city sad
+EN000055 food travel old rain write red big fast run house work friend city school
+EN000056 travel new dog green red fast cat work family sun big city small run
+EN000057 green travel write school mountain small new family friend work beach music dance house
+EN000058 sun mountain dance cat friend red travel new work read school sad family green
+EN000059 happy dance travel mountain water write dog music sad small read slow old family
+EN000060 food new cat read dog fast family run city red house old big friend
+EN000061 slow new mountain cat run rain dog family dance travel red happy city food
+EN000062 sun green red work city fast house dance mountain water small family rain travel
+EN000063 new rain house cat happy fast read green sun red sad friend food water
+EN000064 run read beach big old mountain red city sad school small family slow sun
+EN000065 food city old house school dance green read family fast red write big cat
+EN000066 music big sun dog happy city write green house red food travel work water
+EN000067 work read water red sun music old new beach slow dance run green big
+EN000068 new write old food mountain big dance friend read school happy beach rain water
+EN000069 family water write run small school house fast read green mountain slow travel beach
+EN000070 big dog run old red read beach cat water fast travel mountain friend green
+EN000071 read friend mountain sun dance green travel write beach new music happy small run
+EN000072 dog house food green beach sun travel family music new write city red sad
+EN000073 friend sad beach fast rain food water read run sun big old work write
+EN000074 write sad red new cat beach dog slow small sun city friend rain water
+EN000075 new green run slow happy city fast water mountain music family school red dog
+EN000076 city dance green read happy friend water music slow work mountain write food cat
+EN000077 food school travel music rain slow old green beach read new write big city
+EN000078 run sun old house water green happy dog travel big friend city new rain
+EN000079 old sun dance travel sad fast family read cat friend food run water mountain
+EN000080 green music water sad slow travel dance beach mountain school big write happy family
+EN000081 green dog read beach fast rain run happy write big food work old slow
+EN000082 house music city food run small beach new travel sun water happy write rain
+EN000083 write rain food family read small school friend travel run mountain house old big
+EN000084 happy write cat friend water school work small sad travel big beach run old
+EN000085 dance music water rain red city old dog write mountain school happy sad green
+EN000086 sun small run dog travel family rain music school dance city work big red
+EN000087 new beach dog small travel work sad music family write city house dance red
+EN000088 sun write house city read dance new water music green slow mountain fast food
+EN000089 house old read rain travel city sun happy fast dance red mountain sad cat
+EN000090 mountain fast green red cat rain friend write food big music run family house
+EN000091 beach travel write dance green small run sun school house dog old slow mountain
+EN000092 old green dance friend read mountain house run slow work school dog big fast
+EN000093 read mountain cat sun friend dance work family food fast sad new water happy
+EN000094 small work city water beach food fast big rain friend sun school house run
+EN000095 music family house friend dance beach water happy green rain small run travel fast
+EN000096 fast cat run family rain happy slow water big sad travel read beach food
+EN000097 green city rain school work mountain house food sun cat run dog happy travel
+EN000098 read dog red school travel water city big fast small beach family food mountain
+EN000099 fast dog dance school music happy city small food green mountain slow big friend
+EN000100 write sun slow dance read family run small happy work fast cat food music
+EN000101 water happy read green red friend family food small beach slow work write cat
+EN000102 friend small family rain cat big slow beach run water sad sun food city
+EN000103 new small house read friend beach happy food slow school big water sad old
+EN000104 work happy sad write family music rain cat friend house red run slow food
+EN000105 sad mountain run beach water slow city rain big house cat food sun old
+EN000106 big work friend sun food school travel music city read house sad fast dog
+EN000107 small happy slow travel beach mountain fast sun family water dance big city house
+EN000108 happy music sun food big dog cat dance old mountain green city travel new
+EN000109 write small red travel run slow dog sad rain dance big city friend happy
+EN000110 slow dance food green music new big happy sad read small rain travel family
+EN000111 friend sad run dance food mountain big work water sun family rain green red
+EN000112 work write mountain cat old travel house family rain small happy read dance green
+EN000113 school green water music beach slow read dog write friend old mountain dance work
+EN000114 green house travel red family happy big fast water friend dance city dog food
+EN000115 sad green city dog run dance sun read food work small house old new
+EN000116 house happy food rain new cat write sun read sad school travel city small
+EN000117 dance small fast dog old mountain happy slow new rain sun music green beach
+EN000118 new run big red city dance green school write fast sad rain food beach
+EN000119 work music old green red cat dog water mountain rain fast food write big
+EN000120 water mountain happy family house write run read old dog travel slow dance big
+EN000121 slow new run mountain work dance rain house read beach water family sad school
+EN000122 dog new rain music read family sun red friend mountain house work travel city
+EN000123 family old friend travel food dog happy cat red new music big sad water
+EN000124 rain travel write slow old green red read dog friend dance run happy fast
+EN000125 work read water old small food sad red mountain rain sun beach green friend
+EN000126 green mountain old work house red travel write dance school slow cat water new
+EN000127 water work food dog travel mountain write new happy school music beach rain cat
+EN000128 music write water run fast food read old red family big new mountain dog
+EN000129 school sad dance rain sun cat fast beach food new happy read travel water
+EN000130 school dog mountain read write city old small red run water music sad beach
+EN000131 friend rain school happy sun sad write dance read house new slow city old
+EN000132 dance dog old beach new family water work house school run food music cat
+EN000133 dog old red read music house food sad work happy beach water small rain
+EN000134 happy write family dog house beach old sad dance fast green city rain read
+EN000135 family slow green house small school old big write fast music read new cat
+EN000136 happy cat write school old travel city sad fast friend red rain water food
+EN000137 travel small city rain music water big house dance mountain family read new fast
+EN000138 city fast red mountain friend small food happy sad family big sun new slow
+EN000139 fast school write green water small happy beach cat dog work slow food music
+EN000140 travel school small run house green water sad mountain dance happy beach write cat
+EN000141 family beach big happy write fast music run water dog cat sad city dance
+EN000142 run water city sun beach red rain old read happy fast school big family
+EN000143 beach family new small dance old rain water food slow work music green house
+EN000144 school beach read music cat family food write mountain sun fast run rain city
+EN000145 happy mountain small food red big beach city run write dog sun school dance
+EN000146 small travel read dog house old school red mountain fast sun rain sad family
+EN000147 work dog water slow beach rain family happy city music travel big green friend
+EN000148 water read run travel dance house city happy slow sun work food red rain
+EN000149 big water house old red read small happy food write work rain run travel
+EN000150 happy water travel food sun school cat beach friend green dance family city slow
+EN000151 family happy small school rain cat red read travel water music fast new mountain
+EN000152 small travel big beach family red sun rain work happy food green run fast
+EN000153 run mountain family slow read dog food school small new beach house work city
+EN000154 fast cat rain dance food dog old slow travel sun family big house green
+EN000155 new fast work dog big read dance school music friend sun write city small
+EN000156 dog music dance big rain green slow food work new run school write friend
+EN000157 mountain work music old red sad dog new water happy run beach friend cat
+EN000158 fast mountain food red travel water small happy city write friend green slow music
+EN000159 fast sun red big rain food dance slow sad happy friend new small old
+EN000160 fast read sun mountain sad cat city work new run family rain school write
+EN000161 water dog travel happy beach sun dance fast city house music write read school
+EN000162 sad rain house city write work red travel dance food water school new dog
+EN000163 read happy fast school old small red sun city slow big run dance food
+EN000164 new old music small mountain beach read dance red city cat slow happy sun
+EN000165 read travel music beach write run dance fast water sun cat city happy green
+EN000166 rain fast beach family sun cat green music dog red water slow write house
+EN000167 music small mountain sun write beach travel dog sad old read family city food
+EN000168 fast small run write new work sun read beach cat family water house music
+EN000169 read beach dog school water sun small slow big food write fast city new
+EN000170 sad read sun dance old city rain slow green music write food small cat
+EN000171 read small write rain new cat sad slow work dance city friend water food
+EN000172 house music red big fast friend rain water happy run old school mountain new
+EN000173 old write big dog family beach friend read small school house mountain food slow
+EN000174 mountain green travel dog beach small dance sad water cat slow music family house
+EN000175 water school house sad run cat old city food dance big new beach happy
+EN000176 green slow fast house new rain happy school big run family work small friend
+EN000177 mountain friend beach music city cat sad sun big green fast happy run red
+EN000178 beach rain school work slow sun read house old new dog green cat red
+EN000179 family cat house dog old sad small mountain city new rain green big food
+EN000180 old water big rain read write travel small dance friend food fast slow house
+EN000181 water old small mountain cat fast rain school new sad green family beach dog
+EN000182 big house food cat work music water read happy write beach small new city
+EN000183 happy slow red mountain travel music food big beach run dog friend sad new
+EN000184 food city green slow cat music travel sun house run school fast happy dog
+EN000185 small friend dog happy school work rain sun read travel dance sad house run
+EN000186 food mountain big run new cat beach sad small school fast sun dog house
+EN000187 sad travel write family small water mountain fast new red dance food big house
+EN000188 cat water big beach dog dance friend new sun house happy mountain travel rain
+EN000189 rain big water dance sad sun fast house write green old friend travel work
+EN000190 friend travel write family dance slow old music dog green water school sun read
+EN000191 red school green run sun beach city music fast rain family cat dog house
+EN000192 travel family friend food dog new water dance sun sad work beach old music
+EN000193 mountain family green read dance school travel sun sad fast food friend happy music
+EN000194 sad dance work slow beach fast red green school music old big water travel
+EN000195 read school rain big travel beach sad house work red dance fast family write
+EN000196 cat friend fast work school food music old write family small water slow run
+EN000197 water new big dance green work rain travel school city dog small red read
+EN000198 work red sad big dance house mountain write cat food travel dog small school
+EN000199 water family old beach school sun read write fast work red rain new run
+EN000200 green run dog family house happy city dance sad beach music cat work friend
+PT000001 lento amigo escola cachorro verde danca ler agua casa praia novo cidade feliz montanha escrever sol chuva Você trabalho grande
+PT000002 amigo musica escrever novo rapido danca velho sol gato triste cidade escola viajar agua praia casa lento correr Você feliz
+PT000003 gato trabalho casa sol musica grande correr praia rapido verde triste ler feliz Você cidade cachorro agua amigo novo familia
+PT000004 pequeno verde trabalho novo agua grande feliz sol casa danca musica Você lento cachorro comida escrever montanha escola chuva praia
+PT000005 trabalho rapido casa familia cachorro novo agua correr sol musica Você gato grande ler feliz triste danca pequeno lento praia
+PT000006 praia amigo velho escrever casa agua rapido pequeno comida cachorro escola verde cidade danca ler musica grande Você chuva gato
+PT000007 verde lento comida pequeno familia musica agua escola feliz trabalho ler correr danca amigo velho escrever Você rapido sol praia
+PT000008 pequeno viajar familia feliz casa cachorro triste comida verde agua amigo velho sol Você grande chuva danca escola escrever lento
+PT000009 trabalho lento velho montanha cidade escola musica rapido gato grande casa verde escrever feliz ler Você viajar sol pequeno correr
+PT000010 musica cidade amigo danca pequeno velho viajar trabalho grande comida rapido chuva cachorro montanha feliz familia novo lento praia verde
+PT000011 musica Você novo viajar montanha cidade casa trabalho correr sol praia agua grande escola lento chuva amigo pequeno danca cachorro
+PT000012 triste novo feliz ler montanha Você rapido danca lento familia escrever viajar musica pequeno escola praia grande comida casa amigo
+PT000013 feliz montanha gato casa escrever pequeno velho novo praia cidade sol chuva trabalho Você comida escola musica rapido agua ler
+PT000014 viajar lento feliz grande musica escrever familia ler velho escola gato trabalho chuva cidade amigo danca Você montanha cachorro sol
+PT000015 rapido ler lento viajar trabalho pequeno danca cidade amigo praia velho verde sol musica escrever agua montanha Você grande comida
+PT000016 pequeno viajar casa grande triste montanha sol feliz amigo cachorro agua novo escrever trabalho chuva Você verde musica rapido velho
+PT000017 comida agua viajar escola casa musica praia chuva pequeno montanha lento familia grande rapido gato danca escrever sol velho triste
+PT000018 trabalho amigo danca sol verde casa correr viajar Você ler pequeno cachorro escrever cidade novo velho escola triste familia gato
+PT000019 chuva amigo montanha casa grande Você feliz lento comida cidade verde agua musica pequeno gato cachorro velho ler novo escrever
+PT000020 verde feliz rapido velho familia escola novo gato sol chuva amigo casa agua praia grande escrever Você pequeno correr cachorro
+PT000021 agua sol viajar amigo danca Você lento casa ler escrever grande trabalho triste correr musica montanha gato velho rapido pequeno
+PT000022 gato sol feliz lento trabalho viajar velho musica danca familia agua amigo rapido casa montanha praia comida Você triste cidade
+PT000023 montanha agua musica gato danca rapido praia Você trabalho correr casa pequeno ler triste verde cachorro escola novo grande sol
+PT000024 velho pequeno trabalho praia agua comida musica viajar cidade Você montanha danca sol rapido novo casa cachorro familia escola correr
+PT000025 Você cachorro feliz viajar triste gato correr escrever verde ler escola pequeno novo comida velho trabalho amigo musica montanha lento
+PT000026 sol chuva comida cachorro escola pequeno cidade gato trabalho casa familia rapido agua praia Você feliz velho correr musica ler
+PT000027 correr feliz musica lento montanha viajar agua cidade velho cachorro verde trabalho rapido triste familia escrever ler danca sol praia
+PT000028 musica comida correr pequeno sol praia montanha casa agua feliz trabalho ler escrever gato cachorro rapido viajar velho familia triste
+PT000029 sol musica chuva escola agua correr pequeno Você rapido verde lento novo triste trabalho praia casa comida cidade viajar familia
+PT000030 cidade verde amigo comida escola Você lento montanha ler viajar chuva sol trabalho correr escrever velho cachorro grande rapido feliz
+PT000031 verde velho comida danca correr montanha musica novo lento sol casa amigo agua grande chuva Você cachorro trabalho feliz ler
+PT000032 familia casa trabalho viajar lento sol grande escola feliz triste musica novo Você comida gato velho ler pequeno amigo montanha
+PT000033 pequeno escola ler triste escrever praia montanha novo casa musica Você velho cidade danca familia sol correr rapido viajar feliz
+PT000034 amigo praia chuva feliz musica trabalho comida triste danca velho familia escrever correr montanha grande escola sol rapido cachorro verde
+PT000035 comida feliz escrever cachorro trabalho correr cidade viajar lento chuva Você triste velho grande praia gato novo montanha musica rapido
+PT000036 viajar agua grande danca velho casa triste comida trabalho cidade amigo sol correr feliz pequeno familia escrever rapido chuva novo
+PT000037 novo agua Você triste cidade verde cachorro praia comida gato escola familia viajar sol pequeno trabalho musica casa grande montanha
+PT000038 ler correr rapido verde casa pequeno musica sol escola chuva cachorro agua triste feliz praia cidade viajar lento trabalho escrever
+PT000039 feliz chuva familia escola rapido Você correr grande casa sol trabalho montanha escrever cidade praia novo cachorro musica verde velho
+PT000040 praia Você cachorro musica trabalho sol viajar velho novo feliz triste amigo verde agua escrever ler chuva correr montanha rapido
+PT000041 viajar comida correr musica familia cachorro Você chuva rapido montanha grande lento velho gato agua casa trabalho novo triste feliz
+PT000042 correr feliz verde ler escrever Você velho montanha lento sol gato cidade agua escola comida triste casa musica novo danca
+PT000043 viajar cachorro novo montanha feliz amigo comida rapido familia casa escrever ler lento verde velho grande Você cidade escola triste
+PT000044 escrever ler familia cidade casa agua correr novo amigo viajar rapido Você danca chuva musica trabalho verde feliz triste escola
+PT000045 escola musica cidade verde triste gato ler pequeno Você montanha chuva velho cachorro rapido grande agua lento trabalho correr novo
+PT000046 cachorro Você velho lento escola verde rapido correr amigo sol familia ler gato viajar agua grande comida cidade montanha praia
+PT000047 Você sol correr viajar chuva feliz lento cachorro familia casa velho pequeno gato praia grande montanha novo rapido escrever amigo
+PT000048 grande cidade novo escola rapido chuva ler escrever sol casa danca montanha correr praia pequeno agua triste comida trabalho Você
+PT000049 escola danca viajar pequeno verde feliz cachorro montanha velho amigo Você trabalho novo ler cidade agua gato triste comida familia
+PT000050 danca rapido Você feliz triste cachorro praia amigo grande pequeno velho correr verde gato cidade agua ler familia casa escrever
+PT000051 familia praia escola feliz chuva amigo cachorro velho rapido montanha grande gato casa cidade trabalho sol ler triste musica comida
+PT000052 danca amigo cachorro trabalho ler novo sol montanha cidade gato Você familia musica chuva correr triste pequeno praia grande verde
+PT000053 praia escola comida verde gato danca familia novo escrever chuva Você musica cidade lento casa trabalho triste velho pequeno viajar
+PT000054 viajar musica Você casa gato comida novo trabalho escrever rapido grande triste cidade velho correr lento amigo feliz escola ler
+PT000055 escola praia grande correr lento pequeno cachorro rapido cidade escrever feliz ler musica sol familia Você verde danca casa novo
+PT000056 comida familia casa correr amigo viajar cidade rapido novo lento pequeno chuva praia verde triste cachorro gato musica feliz velho
+PT000057 lento casa montanha danca velho viajar cachorro rapido pequeno sol cidade musica grande chuva Você triste praia feliz escola escrever
+PT000058 verde lento cidade praia viajar comida trabalho grande chuva correr escola triste ler escrever novo amigo gato pequeno rapido Você
+PT000059 cidade praia ler cachorro pequeno novo amigo escrever lento velho feliz triste escola montanha casa musica Você rapido viajar verde
+PT000060 ler pequeno cidade feliz escola escrever cachorro gato agua trabalho comida triste viajar novo musica montanha casa praia correr sol
+PT000061 sol viajar chuva escrever grande praia casa escola danca montanha cidade cachorro trabalho correr rapido agua pequeno triste verde novo
+PT000062 sol ler Você praia casa novo agua pequeno musica gato danca feliz grande correr cachorro rapido chuva comida cidade amigo
+PT000063 pequeno viajar correr trabalho cidade comida verde grande familia amigo danca montanha velho chuva ler Você gato cachorro feliz escola
+PT000064 correr ler pequeno cidade musica triste viajar cachorro grande escrever feliz trabalho montanha agua escola lento praia velho chuva danca
+PT000065 sol comida Você verde chuva musica cidade gato pequeno lento ler familia montanha triste escola agua escrever casa rapido correr
+PT000066 viajar rapido ler escola cachorro casa familia gato pequeno sol praia trabalho musica agua amigo comida verde grande Você chuva
+PT000067 gato correr velho comida rapido lento feliz escrever escola novo casa triste praia amigo viajar sol verde cachorro trabalho cidade
+PT000068 montanha correr triste rapido verde grande Você ler amigo viajar praia danca sol velho gato cachorro feliz cidade trabalho escrever
+PT000069 praia triste velho amigo comida cidade musica gato casa viajar sol familia lento feliz escrever grande montanha cachorro chuva verde
+PT000070 escrever correr cidade familia sol comida velho praia feliz ler agua triste pequeno danca grande verde escola casa chuva gato
+PT000071 cachorro sol cidade velho familia triste comida montanha agua rapido gato feliz ler grande praia verde danca musica correr chuva
+PT000072 velho familia lento cidade correr montanha pequeno verde grande casa musica novo feliz Você ler amigo rapido agua cachorro chuva
+PT000073 velho amigo sol casa lento escola montanha praia familia rapido trabalho feliz Você agua viajar gato musica chuva cidade novo
+PT000074 escola Você agua viajar cidade novo rapido musica chuva amigo casa comida gato cachorro triste verde grande correr familia danca
+PT000075 agua chuva viajar lento gato novo trabalho correr verde danca musica praia cidade Você comida ler escola casa familia feliz
+PT000076 escrever pequeno escola amigo gato trabalho familia agua triste rapido comida cachorro danca novo praia chuva cidade sol viajar lento
+PT000077 cidade agua casa gato viajar amigo escrever comida rapido ler danca grande cachorro feliz sol familia trabalho praia chuva correr
+PT000078 cidade grande triste danca trabalho escrever amigo novo escola correr gato sol chuva musica pequeno Você praia viajar familia verde
+PT000079 correr triste escrever feliz amigo agua cidade comida Você montanha praia cachorro escola chuva grande velho verde lento pequeno ler
+PT000080 familia agua comida Você trabalho lento grande montanha danca amigo escrever chuva praia triste ler cachorro novo feliz musica correr
+PT000081 novo trabalho danca amigo lento cidade praia Você cachorro ler viajar musica chuva gato sol velho pequeno grande casa correr
+PT000082 escola novo triste trabalho Você correr viajar musica amigo praia danca chuva familia verde pequeno rapido sol agua cidade escrever
+PT000083 viajar amigo escrever chuva escola grande verde velho cidade feliz Você familia sol lento novo danca rapido agua casa cachorro
+PT000084 casa grande familia chuva triste Você danca pequeno cachorro ler praia escrever velho cidade novo rapido comida gato viajar correr
+PT000085 musica familia gato escrever praia grande correr montanha agua feliz trabalho triste verde ler comida escola viajar novo rapido danca
+PT000086 musica pequeno Você viajar grande amigo trabalho familia escola casa cachorro rapido correr sol danca comida verde agua lento praia
+PT000087 cachorro rapido comida chuva feliz montanha grande amigo danca familia novo lento viajar correr praia verde escola triste escrever ler
+PT000088 lento comida familia velho chuva montanha verde pequeno Você cidade correr rapido amigo feliz danca sol grande musica trabalho casa
+PT000089 danca grande Você escola correr lento agua familia praia ler pequeno comida triste velho amigo novo trabalho montanha cidade cachorro
+PT000090 cachorro viajar triste rapido montanha Você feliz escrever velho correr chuva gato agua praia escola verde danca trabalho pequeno comida
+PT000091 escrever casa familia cidade trabalho velho montanha lento triste amigo danca ler praia chuva pequeno correr grande Você escola comida
+PT000092 familia amigo velho rapido musica feliz grande novo escrever viajar agua praia ler trabalho Você chuva pequeno lento triste escola
+PT000093 cachorro gato lento comida amigo verde trabalho escrever sol escola grande triste velho correr cidade rapido pequeno Você ler chuva
+PT000094 casa pequeno velho triste cidade ler familia praia grande musica amigo trabalho escrever comida novo chuva viajar danca lento cachorro
+PT000095 escola ler gato agua pequeno grande praia trabalho danca cachorro montanha comida viajar sol correr musica triste rapido feliz amigo
+PT000096 Você trabalho cachorro sol gato ler escola novo feliz cidade comida casa viajar pequeno amigo velho danca agua escrever praia
+PT000097 triste trabalho danca viajar sol correr verde velho feliz novo cidade cachorro musica casa lento escola rapido praia Você chuva
+PT000098 musica viajar cachorro escrever ler feliz cidade agua lento pequeno trabalho rapido escola triste montanha grande Você comida novo gato
+PT000099 amigo escola correr verde escrever praia ler trabalho comida cachorro rapido feliz chuva sol musica Você montanha agua casa pequeno
+PT000100 familia musica pequeno verde triste sol ler correr novo lento velho agua cachorro rapido viajar escola montanha danca praia trabalho
+PT000101 feliz amigo triste ler montanha musica praia gato verde cidade casa pequeno velho familia danca viajar rapido agua escola lento
+PT000102 comida triste verde viajar rapido trabalho musica pequeno agua gato feliz cachorro ler escrever chuva casa escola velho Você danca
+PT000103 escola pequeno musica ler familia velho escrever grande sol novo rapido agua cidade trabalho amigo Você cachorro verde viajar lento
+PT000104 grande triste ler escola rapido casa cachorro amigo escrever pequeno viajar cidade novo agua correr musica sol gato verde familia
+PT000105 trabalho musica chuva novo verde comida Você velho amigo ler cachorro sol viajar correr triste gato escola cidade casa escrever
+PT000106 lento casa triste sol chuva velho correr praia musica viajar danca grande montanha gato agua verde familia escrever feliz rapido
+PT000107 viajar amigo escola novo lento ler comida chuva Você feliz escrever montanha velho casa gato trabalho familia grande triste cidade
+PT000108 agua viajar correr grande sol escola chuva novo cidade praia Você gato pequeno escrever musica danca rapido triste feliz velho
+PT000109 familia ler danca musica cidade agua escrever feliz comida verde viajar rapido gato trabalho praia casa grande lento sol correr
+PT000110 cidade velho lento grande chuva gato correr pequeno novo escola verde amigo viajar sol escrever ler familia triste casa Você
+PT000111 chuva agua musica cachorro verde familia cidade grande feliz rapido Você amigo praia montanha gato trabalho escrever comida sol lento
+PT000112 correr triste musica rapido casa grande cidade chuva danca gato ler montanha pequeno novo comida escrever Você velho trabalho feliz
+PT000113 triste danca gato praia escola correr viajar montanha pequeno cidade sol amigo musica casa familia velho novo feliz cachorro agua
+PT000114 sol trabalho praia casa triste verde cachorro novo chuva velho feliz rapido danca correr lento agua familia comida viajar gato
+PT000115 correr rapido viajar praia agua pequeno gato grande amigo cachorro cidade verde novo trabalho lento chuva sol ler Você triste
+PT000116 novo ler escrever pequeno cidade Você verde feliz casa grande viajar familia cachorro musica lento velho praia comida escola rapido
+PT000117 montanha Você danca escola familia casa pequeno agua triste grande lento escrever gato chuva velho comida cidade verde novo amigo
+PT000118 cidade casa Você viajar triste velho amigo gato praia escola agua escrever sol verde danca chuva pequeno montanha musica ler
+PT000119 agua velho lento sol viajar casa danca comida cidade escola praia ler pequeno cachorro amigo gato escrever feliz familia verde
+PT000120 velho agua pequeno gato ler sol comida rapido Você cidade correr triste lento familia amigo feliz trabalho praia musica novo
+PT000121 gato pequeno viajar montanha casa musica cidade verde feliz Você danca velho correr cachorro grande escrever lento escola sol praia
+PT000122 ler gato montanha chuva triste musica rapido cachorro trabalho escola velho novo danca comida lento casa correr familia praia verde
+PT000123 danca grande triste sol cidade escrever lento ler escola praia rapido comida pequeno viajar trabalho cachorro feliz agua correr verde
+PT000124 novo rapido pequeno montanha feliz comida escola cachorro familia gato Você ler chuva cidade velho sol verde agua correr viajar
+PT000125 sol velho praia ler cidade escrever cachorro comida escola pequeno montanha grande feliz triste Você familia chuva agua correr viajar
+PT000126 verde cachorro pequeno trabalho rapido viajar escrever familia chuva casa Você novo cidade montanha praia velho triste comida agua grande
+PT000127 gato velho triste escrever comida cachorro novo pequeno feliz praia ler rapido cidade escola danca trabalho musica amigo grande verde
+PT000128 trabalho amigo rapido triste grande familia novo correr feliz viajar lento verde casa praia cachorro gato pequeno montanha danca velho
+PT000129 danca triste pequeno cidade cachorro gato novo familia escrever verde trabalho escola viajar rapido comida feliz musica sol velho casa
+PT000130 montanha praia chuva musica amigo agua gato danca lento novo viajar pequeno triste familia comida cidade grande ler verde escola
+PT000131 amigo familia Você danca feliz casa comida lento escola trabalho verde cachorro velho novo escrever montanha ler musica agua viajar
+PT000132 novo velho amigo escrever cachorro trabalho grande agua gato familia pequeno escola verde triste cidade montanha viajar casa comida danca
+PT000133 agua viajar escrever Você correr montanha verde sol pequeno escola gato ler chuva casa cachorro grande musica trabalho praia lento
+PT000134 lento ler familia trabalho triste velho viajar pequeno escola grande musica casa cidade Você feliz comida cachorro chuva novo correr
+PT000135 comida chuva cidade escola velho viajar musica lento ler pequeno amigo montanha cachorro rapido sol gato triste familia novo correr
+PT000136 praia sol cidade cachorro feliz escrever escola grande gato trabalho Você lento viajar musica correr pequeno familia montanha comida danca
+PT000137 Você trabalho verde gato ler lento escola correr feliz familia viajar pequeno casa praia musica cachorro novo triste amigo danca
+PT000138 agua lento praia chuva velho verde escola grande cidade amigo comida pequeno danca correr cachorro feliz gato ler escrever novo
+PT000139 familia chuva cachorro grande Você musica sol triste lento correr trabalho velho escrever viajar gato comida cidade ler danca rapido
+PT000140 cachorro agua praia sol comida Você grande gato chuva viajar ler lento velho correr verde casa feliz escrever escola cidade
+PT000141 amigo montanha Você ler correr grande viajar escola agua novo gato escrever pequeno velho praia casa trabalho cachorro lento chuva
+PT000142 ler velho escrever verde cidade feliz Você sol danca viajar gato familia montanha cachorro amigo casa rapido comida agua escola
+PT000143 grande musica trabalho praia amigo chuva sol Você familia feliz triste verde escola rapido lento viajar pequeno velho montanha casa
+PT000144 verde escola montanha Você escrever correr praia cidade gato novo velho lento grande familia viajar amigo cachorro feliz trabalho triste
+PT000145 novo rapido Você pequeno feliz lento danca chuva sol amigo velho correr verde cidade comida trabalho escrever cachorro familia viajar
+PT000146 praia grande sol escrever cachorro rapido ler Você correr feliz novo chuva agua verde montanha familia cidade triste musica escola
+PT000147 agua cidade grande verde novo feliz rapido lento amigo pequeno danca praia triste velho montanha comida sol musica escrever escola
+PT000148 trabalho escrever cidade viajar cachorro feliz correr montanha triste rapido escola velho praia amigo Você familia danca agua chuva comida
+PT000149 praia escrever escola rapido agua familia triste trabalho comida chuva sol pequeno Você casa ler gato montanha grande correr lento
+PT000150 escola danca escrever comida sol rapido montanha pequeno ler trabalho velho Você gato musica novo feliz chuva correr viajar verde
+PT000151 lento escrever agua grande familia cidade velho sol praia novo correr cachorro casa montanha amigo chuva musica gato rapido ler
+PT000152 trabalho musica novo cachorro casa triste agua velho pequeno correr comida lento escola sol ler feliz Você viajar grande montanha
+PT000153 chuva Você comida rapido musica casa gato velho montanha ler agua escrever danca verde grande cidade correr familia pequeno sol
+PT000154 rapido amigo chuva velho agua trabalho lento Você sol danca novo escola comida verde casa cachorro escrever feliz musica triste
+PT000155 danca trabalho sol comida musica lento viajar gato verde Você ler rapido familia velho triste escrever grande chuva correr cachorro
+PT000156 montanha grande danca familia praia viajar velho amigo ler trabalho Você comida chuva musica escola rapido cidade casa verde escrever
+PT000157 feliz danca casa amigo praia Você cidade sol agua comida musica ler escrever novo triste velho familia chuva correr rapido
+PT000158 verde cidade chuva casa musica correr novo praia comida cachorro amigo lento gato danca sol escola grande triste feliz trabalho
+PT000159 cidade danca rapido verde amigo cachorro ler escola sol chuva trabalho comida velho novo correr feliz lento gato montanha familia
+PT000160 escola gato cachorro pequeno escrever verde amigo cidade trabalho chuva Você musica correr danca triste sol praia grande velho comida
+PT000161 escola rapido Você montanha viajar chuva novo casa cidade familia lento verde triste gato danca trabalho velho escrever correr grande
+PT000162 familia verde grande cachorro cidade trabalho danca amigo correr casa agua praia triste feliz Você escrever pequeno rapido velho escola
+PT000163 danca gato pequeno Você sol familia velho novo chuva viajar amigo casa comida agua grande ler musica cidade rapido correr
+PT000164 cachorro triste casa rapido grande chuva familia escrever comida praia agua verde trabalho cidade amigo viajar danca novo correr ler
+PT000165 ler casa familia cidade sol escrever trabalho viajar comida novo agua cachorro pequeno Você amigo praia rapido escola chuva gato
+PT000166 amigo feliz musica velho trabalho praia danca triste cachorro gato familia ler pequeno Você novo grande montanha chuva cidade casa
+PT000167 triste amigo verde escrever chuva novo grande feliz montanha velho cachorro cidade danca praia pequeno rapido casa ler gato lento
+PT000168 amigo Você ler velho casa cachorro escola montanha comida pequeno chuva grande agua musica lento novo verde cidade praia feliz
+PT000169 trabalho escola viajar montanha novo correr amigo familia cachorro sol pequeno rapido lento velho musica triste grande ler praia feliz
+PT000170 cachorro casa cidade triste Você escrever amigo feliz viajar velho ler chuva comida verde trabalho sol escola agua praia gato
+PT000171 cidade casa chuva verde danca Você amigo lento ler gato viajar comida correr triste musica velho escrever grande agua novo
+PT000172 agua novo Você lento viajar danca musica grande rapido familia montanha comida cachorro escrever ler sol praia feliz escola chuva
+PT000173 sol ler praia novo correr familia feliz comida lento montanha chuva Você grande cidade musica velho triste escrever trabalho casa
+PT000174 Você familia sol viajar pequeno musica lento ler amigo trabalho novo montanha danca comida praia velho cachorro triste feliz escola
+PT000175 escola Você trabalho comida verde praia velho cidade agua ler casa amigo cachorro montanha rapido danca triste feliz chuva gato
+PT000176 novo correr amigo triste familia danca feliz lento sol escrever escola casa velho rapido agua gato verde chuva grande viajar
+PT000177 pequeno triste Você verde sol escola casa musica danca feliz rapido cidade montanha escrever praia amigo correr novo agua chuva
+PT000178 chuva comida musica viajar novo lento amigo gato casa danca Você escrever feliz velho verde triste trabalho correr pequeno rapido
+PT000179 musica lento cachorro correr praia ler escola rapido Você trabalho viajar gato verde comida agua amigo danca grande velho pequeno
+PT000180 montanha casa correr danca trabalho sol praia viajar pequeno novo feliz gato agua triste verde comida Você ler rapido cachorro
+PT000181 amigo correr grande ler Você novo montanha escola escrever verde chuva feliz pequeno rapido triste agua sol praia viajar familia
+PT000182 cidade comida gato amigo correr velho triste escrever grande danca Você agua praia familia montanha feliz musica ler escola pequeno
+PT000183 grande comida casa agua cidade amigo cachorro Você musica danca chuva feliz lento pequeno triste verde escrever escola ler praia
+PT000184 musica feliz sol grande familia chuva viajar cachorro rapido pequeno velho gato ler verde cidade Você danca casa comida praia
+PT000185 correr danca gato pequeno trabalho agua amigo velho cidade familia comida grande praia chuva Você montanha musica lento sol ler
+PT000186 praia trabalho rapido gato pequeno amigo escola chuva velho escrever montanha comida ler sol feliz lento agua correr cidade casa
+PT000187 comida chuva praia lento familia trabalho ler rapido velho escrever danca agua cidade cachorro viajar gato pequeno casa sol verde
+PT000188 escrever novo cidade feliz gato cachorro comida montanha escola casa praia triste ler velho agua grande trabalho chuva amigo verde
+PT000189 comida rapido verde cidade sol casa chuva Você pequeno viajar ler lento feliz montanha escrever velho triste gato cachorro amigo
+PT000190 gato montanha viajar ler lento comida cachorro agua praia pequeno feliz verde escola danca triste chuva sol correr musica cidade
+PT000191 cachorro novo correr familia pequeno gato rapido verde grande casa cidade amigo trabalho ler lento musica triste danca praia Você
+PT000192 agua sol casa correr cidade escrever feliz verde ler triste musica familia praia montanha danca grande amigo escola gato cachorro
+PT000193 triste sol amigo familia montanha correr rapido comida escrever escola chuva praia casa danca viajar cachorro pequeno trabalho cidade novo
+PT000194 casa Você feliz ler novo pequeno triste escola comida amigo escrever chuva agua cidade musica trabalho montanha familia gato cachorro
+PT000195 novo feliz viajar cachorro praia montanha lento rapido triste cidade verde chuva grande escrever comida amigo Você velho escola correr
+PT000196 trabalho cidade feliz amigo cachorro triste casa viajar rapido verde sol escola lento correr escrever pequeno agua montanha musica velho
+PT000197 familia feliz agua viajar velho correr cachorro verde casa amigo pequeno chuva sol Você novo montanha lento comida grande escola
+PT000198 amigo feliz comida novo pequeno cidade triste musica cachorro rapido escrever verde sol casa trabalho gato familia Você chuva lento
+PT000199 amigo escola correr praia agua musica sol verde familia montanha viajar rapido triste casa cidade comida danca velho novo ler
+PT000200 lento montanha grande viajar Você casa danca escrever rapido verde pequeno velho cachorro sol chuva escola amigo musica praia feliz
+DT000001 foxtrot india charlie three bravo juliet yankee mike xray lima
+DT000002 india oscar yankee alpha lima sierra echo delta hotel tango
+DT000003 two whiskey echo one charlie romeo mike foxtrot juliet sierra
+DT000004 xray quebec papa uniform delta four juliet oscar whiskey one
+DT000005 mike papa oscar three kilo juliet xray whiskey lima yankee
+DT000006 whiskey foxtrot sierra yankee oscar charlie victor bravo tango lima
+DT000007 tango juliet yankee foxtrot sierra xray november golf hotel whiskey
+DT000008 zulu three yankee xray sierra echo papa hotel victor romeo
+DT000009 lima two juliet alpha romeo uniform quebec mike november delta
+DT000010 xray victor bravo november hotel two mike golf india papa
+DT000011 echo hotel papa whiskey golf charlie three romeo two bravo
+DT000012 alpha bravo romeo whiskey kilo two four xray papa echo
+DT000013 alpha quebec lima oscar three xray delta echo golf papa
+DT000014 papa mike hotel yankee bravo one lima foxtrot romeo november
+DT000015 victor sierra juliet whiskey oscar uniform quebec kilo alpha papa
+DT000016 delta one yankee two foxtrot romeo kilo uniform charlie oscar
+DT000017 november delta yankee alpha golf papa hotel uniform bravo lima
+DT000018 two alpha romeo yankee hotel sierra four november charlie oscar
+DT000019 foxtrot one india zulu november golf lima juliet sierra three
+DT000020 victor zulu yankee uniform one four xray bravo foxtrot delta
+DT000021 alpha tango romeo papa mike golf xray india kilo one
+DT000022 three four echo uniform romeo one zulu tango india charlie
+DT000023 yankee tango four november kilo golf oscar papa romeo xray
+DT000024 zulu two delta whiskey three kilo india foxtrot charlie juliet
+DT000025 charlie foxtrot zulu xray juliet sierra oscar hotel tango papa
+DT000026 two echo zulu papa four uniform one tango whiskey juliet
+DT000027 three alpha sierra bravo charlie yankee two kilo romeo foxtrot
+DT000028 xray echo delta victor oscar quebec romeo two foxtrot tango
+DT000029 alpha quebec echo tango charlie hotel sierra yankee kilo delta
+DT000030 papa three bravo two foxtrot november charlie lima xray mike
+DT000031 mike hotel whiskey xray bravo zulu golf victor sierra india
+DT000032 zulu oscar alpha mike juliet bravo papa november kilo one
+DT000033 november golf uniform foxtrot hotel three tango whiskey oscar bravo
+DT000034 foxtrot oscar quebec yankee bravo india xray delta november three
+DT000035 lima kilo one victor oscar romeo whiskey four foxtrot juliet
+DT000036 mike zulu uniform lima charlie golf india victor yankee echo
+DT000037 one whiskey two uniform xray india foxtrot bravo victor golf
+DT000038 echo delta kilo juliet lima four foxtrot victor zulu tango
+DT000039 golf charlie alpha tango foxtrot two hotel india four mike
+DT000040 alpha yankee oscar lima delta juliet sierra india two one
+DT000041 foxtrot yankee tango three golf india mike bravo lima alpha
+DT000042 victor romeo uniform charlie one yankee tango papa whiskey hotel
+DT000043 xray lima yankee four three two papa november uniform alpha
+DT000044 foxtrot papa kilo hotel victor zulu lima two four three
+DT000045 foxtrot india juliet kilo victor four one yankee alpha hotel
+DT000046 bravo papa romeo whiskey november yankee mike foxtrot zulu two
+DT000047 yankee india papa kilo two alpha charlie mike echo hotel
+DT000048 november three lima juliet quebec hotel oscar alpha papa victor
+DT000049 sierra juliet quebec uniform victor november foxtrot india xray hotel
+DT000050 three kilo xray quebec charlie hotel tango uniform november two
+DT000051 juliet mike echo tango charlie four one xray hotel alpha
+DT000052 lima tango four three xray one november delta golf yankee
+DT000053 two november hotel sierra uniform lima romeo three tango xray
+DT000054 oscar quebec four india sierra bravo romeo mike foxtrot one
+DT000055 papa yankee bravo kilo alpha quebec one mike three tango
+DT000056 papa one sierra three xray golf india foxtrot juliet delta
+DT000057 delta victor yankee xray sierra november charlie tango quebec alpha
+DT000058 three whiskey charlie foxtrot india papa alpha two juliet romeo
+DT000059 oscar lima hotel tango juliet zulu three whiskey papa two
+DT000060 whiskey sierra lima papa juliet uniform delta november bravo oscar
+DT000061 mike golf one november hotel xray whiskey juliet oscar quebec
+DT000062 three juliet charlie yankee foxtrot delta alpha sierra bravo two
+DT000063 charlie two tango uniform foxtrot golf one bravo hotel juliet
+DT000064 four juliet charlie india romeo three tango delta echo bravo
+DT000065 whiskey mike india november kilo echo alpha lima golf bravo
+DT000066 one echo sierra whiskey charlie victor four two zulu juliet
+DT000067 uniform sierra three mike echo bravo romeo india papa two
+DT000068 kilo two hotel foxtrot charlie uniform november juliet tango bravo
+DT000069 india quebec zulu oscar juliet echo bravo xray golf victor
+DT000070 hotel foxtrot four kilo tango two yankee uniform november charlie
+DT000071 one two whiskey lima sierra delta uniform zulu romeo hotel
+DT000072 hotel juliet golf whiskey yankee one romeo three zulu two
+DT000073 alpha tango romeo delta uniform papa foxtrot oscar one charlie
+DT000074 kilo mike four papa lima foxtrot november one three juliet
+DT000075 india three charlie four two xray sierra foxtrot oscar alpha
+DT000076 uniform oscar juliet papa sierra delta india romeo tango whiskey
+DT000077 mike uniform three xray golf india papa oscar romeo sierra
+DT000078 november golf alpha echo yankee oscar victor zulu charlie bravo
+DT000079 quebec november india echo xray tango one victor bravo charlie
+DT000080 alpha bravo juliet lima four zulu foxtrot india uniform charlie
+DT000081 zulu tango bravo lima victor juliet two uniform mike romeo
+DT000082 delta kilo echo golf whiskey papa quebec foxtrot charlie hotel
+DT000083 oscar hotel one bravo papa three mike juliet foxtrot golf
+DT000084 india delta xray charlie hotel tango oscar papa sierra echo
+DT000085 mike uniform victor two juliet alpha zulu foxtrot bravo papa
+DT000086 quebec xray delta alpha hotel november four whiskey juliet one
+DT000087 one romeo juliet papa golf november quebec delta foxtrot mike
+DT000088 papa november sierra one mike quebec echo romeo yankee whiskey
+DT000089 sierra zulu whiskey two yankee mike four uniform quebec oscar
+DT000090 oscar delta sierra echo uniform zulu yankee one xray juliet
+DT000091 charlie foxtrot quebec romeo yankee india oscar tango sierra mike
+DT000092 romeo delta india november two three quebec xray uniform alpha
+DT000093 lima alpha bravo india two uniform kilo whiskey one yankee
+DT000094 hotel foxtrot three echo romeo bravo november tango zulu juliet
+DT000095 tango four one sierra oscar charlie echo delta mike papa
+DT000096 lima sierra papa three charlie quebec india juliet two november
+DT000097 uniform india echo one quebec sierra hotel four yankee two
+DT000098 three quebec echo charlie four golf whiskey zulu mike uniform
+DT000099 hotel lima two zulu xray tango papa alpha uniform bravo
+DT000100 three mike uniform papa delta foxtrot two victor alpha one
+DT000101 bravo xray golf victor alpha quebec zulu two delta papa
+DT000102 oscar delta victor two kilo mike golf india november four
+DT000103 bravo xray four juliet lima golf oscar charlie two delta
+DT000104 hotel romeo tango sierra mike kilo echo oscar foxtrot three
+DT000105 november charlie three yankee delta two one india echo quebec
+DT000106 bravo echo mike papa alpha quebec kilo foxtrot lima xray
+DT000107 yankee two echo charlie whiskey zulu alpha uniform foxtrot hotel
+DT000108 two quebec oscar lima charlie sierra hotel xray bravo golf
+DT000109 kilo bravo zulu foxtrot xray november mike romeo victor yankee
+DT000110 kilo charlie four victor quebec juliet three lima alpha foxtrot
+DT000111 tango echo mike four yankee one alpha sierra kilo hotel
+DT000112 november zulu xray lima delta papa victor two bravo golf
+DT000113 oscar charlie one victor zulu hotel mike romeo papa lima
+DT000114 foxtrot four papa november golf two bravo xray juliet quebec
+DT000115 juliet oscar bravo foxtrot yankee whiskey mike zulu november delta
+DT000116 victor hotel quebec india whiskey papa foxtrot xray yankee two
+DT000117 oscar uniform four delta bravo foxtrot tango three victor juliet
+DT000118 one three sierra romeo xray four lima echo alpha yankee
+DT000119 echo quebec romeo two victor sierra foxtrot oscar yankee bravo
+DT000120 echo papa juliet delta four romeo november charlie bravo lima
+DT000121 whiskey alpha zulu oscar lima juliet charlie sierra bravo mike
+DT000122 oscar two kilo romeo lima alpha whiskey delta zulu three
+DT000123 foxtrot two three uniform lima kilo juliet whiskey romeo quebec
+DT000124 november lima victor delta romeo zulu two tango whiskey foxtrot
+DT000125 alpha juliet charlie kilo lima november bravo india delta tango
+DT000126 golf four papa zulu quebec bravo three mike hotel india
+DT000127 mike romeo echo lima papa delta quebec one hotel whiskey
+DT000128 alpha foxtrot kilo four bravo charlie three november india romeo
+DT000129 bravo mike uniform india juliet four hotel lima tango two
+DT000130 hotel oscar november lima one zulu alpha mike xray tango
+DT000131 echo papa four whiskey foxtrot uniform golf quebec mike two
+DT000132 golf sierra victor zulu juliet november one mike echo alpha
+DT000133 kilo zulu juliet uniform november yankee quebec sierra alpha three
+DT000134 lima juliet tango golf november papa whiskey uniform one sierra
+DT000135 alpha juliet india victor charlie echo two sierra zulu golf
+DT000136 bravo india foxtrot romeo alpha lima golf kilo two hotel
+DT000137 hotel two tango sierra november papa oscar victor charlie mike
+DT000138 juliet alpha four one papa echo oscar zulu golf tango
+DT000139 quebec uniform juliet one yankee charlie echo xray three whiskey
+DT000140 three delta alpha zulu quebec sierra xray lima india juliet
+DT000141 zulu oscar sierra delta kilo one papa foxtrot juliet mike
+DT000142 mike quebec lima two xray four yankee echo sierra alpha
+DT000143 november mike hotel oscar golf india bravo alpha charlie three
+DT000144 victor juliet tango foxtrot hotel four oscar echo yankee mike
+DT000145 tango november quebec charlie romeo mike india whiskey two uniform
+DT000146 mike oscar xray one charlie delta golf lima victor quebec
+DT000147 oscar yankee golf one juliet mike bravo india alpha papa
+DT000148 uniform kilo november romeo one whiskey lima mike echo golf
+DT000149 mike uniform delta xray papa kilo sierra november juliet tango
+DT000150 juliet lima echo oscar papa romeo three xray whiskey two
+DT000151 echo hotel zulu november papa foxtrot delta charlie two sierra
+DT000152 one juliet kilo whiskey mike lima alpha tango victor zulu
+DT000153 mike alpha delta whiskey one quebec juliet four sierra tango
+DT000154 romeo mike xray uniform one victor two juliet yankee tango
+DT000155 three quebec uniform charlie juliet papa oscar kilo romeo lima
+DT000156 india sierra kilo hotel bravo uniform golf whiskey tango mike
+DT000157 kilo lima sierra charlie yankee three golf echo juliet two
+DT000158 sierra yankee lima india bravo alpha delta kilo xray golf
+DT000159 oscar kilo golf quebec one victor romeo delta xray two
+DT000160 alpha romeo charlie papa quebec oscar golf juliet hotel two
+DT000161 zulu charlie uniform tango romeo alpha kilo oscar sierra delta
+DT000162 three november echo kilo sierra xray tango golf india two
+DT000163 quebec xray one bravo whiskey delta lima three india victor
+DT000164 india bravo alpha foxtrot romeo tango lima yankee whiskey delta
+DT000165 uniform quebec romeo india lima echo victor bravo one hotel
+DT000166 echo november quebec golf kilo sierra three four yankee papa
+DT000167 tango golf zulu two juliet lima one india yankee whiskey
+DT000168 romeo xray charlie foxtrot echo two india delta three uniform
+DT000169 lima four two papa xray oscar alpha india quebec juliet
+DT000170 two one oscar romeo sierra echo xray juliet foxtrot uniform
+DT000171 victor zulu hotel whiskey uniform november sierra xray tango kilo
+DT000172 foxtrot quebec tango charlie echo alpha delta india xray uniform
+DT000173 echo alpha quebec romeo zulu kilo papa golf hotel oscar
+DT000174 three juliet yankee whiskey oscar tango bravo papa lima november
+DT000175 golf xray zulu one charlie two bravo whiskey three yankee
+DT000176 four sierra lima three charlie oscar bravo yankee kilo victor
+DT000177 yankee golf zulu quebec whiskey three four victor charlie juliet
+DT000178 papa zulu bravo romeo four victor yankee golf three whiskey
+DT000179 charlie victor golf november mike sierra whiskey oscar three quebec
+DT000180 oscar quebec xray foxtrot yankee two three papa alpha mike
+DT000181 papa whiskey victor mike quebec hotel uniform bravo four tango
+DT000182 foxtrot xray delta yankee quebec three india four two bravo
+DT000183 quebec zulu juliet bravo victor charlie three four yankee india
+DT000184 golf one juliet delta kilo bravo mike charlie uniform whiskey
+DT000185 golf tango quebec victor whiskey mike juliet lima three romeo
+DT000186 kilo bravo papa sierra three yankee golf two romeo echo
+DT000187 bravo romeo four lima juliet uniform victor papa india golf
+DT000188 golf zulu mike xray juliet hotel kilo foxtrot india uniform
+DT000189 yankee uniform november lima foxtrot victor zulu hotel four two
+DT000190 november kilo zulu victor whiskey charlie alpha uniform echo delta
+DT000191 golf romeo kilo victor two zulu echo mike xray foxtrot
+DT000192 yankee bravo hotel echo kilo india delta one xray november
+DT000193 kilo quebec xray lima hotel two oscar victor three sierra
+DT000194 papa victor xray quebec golf yankee kilo oscar juliet hotel
+DT000195 golf three foxtrot delta juliet xray quebec alpha lima papa
+DT000196 lima kilo romeo hotel papa two juliet victor golf xray
+DT000197 two hotel zulu foxtrot papa delta alpha uniform kilo whiskey
+DT000198 papa hotel alpha sierra uniform golf bravo juliet lima india
+DT000199 yankee echo whiskey foxtrot lima delta hotel uniform one three
+DT000200 kilo quebec papa delta tango xray oscar echo one charlie
